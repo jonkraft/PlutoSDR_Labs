@@ -55,7 +55,8 @@ tx_gain1 = -10
 sdr.rx_enabled_channels = [0, 1]
 sdr.sample_rate = int(samp_rate)
 sdr.rx_lo = int(rx_lo)
-sdr.gain_control_mode = rx_mode
+sdr.gain_control_mode_chan0 = rx_mode
+sdr.gain_control_mode_chan1 = rx_mode
 sdr.rx_hardwaregain_chan0 = int(rx_gain0)
 sdr.rx_hardwaregain_chan1 = int(rx_gain1)
 sdr.rx_buffer_size = int(num_samps)
@@ -108,6 +109,7 @@ plt.xlabel("frequency [MHz]")
 plt.ylabel("dBfs")
 plt.draw()
 plt.show()
+
 
 
 
